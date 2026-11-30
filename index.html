@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CleanTrack — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0f17;
+      --card: #121826;
+      --text: #e6edf7;
+      --muted: #9aa7bd;
+      --accent: #4f8cff;
+      --border: #232c40;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    h2 { font-size: 18px; margin: 28px 0 10px; color: #ffffff; }
+    p, li { color: var(--text); margin: 0 0 12px; }
+    ul { padding-left: 20px; margin: 0 0 14px; }
+    code {
+      background: rgba(79, 140, 255, 0.14);
+      color: #cfe0ff;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.92em;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — CleanTrack</h1>
+    <div class="meta">Last updated: November 30, 2026</div>
+
+    <p>
+      CleanTrack is a privacy-first browser time tracking extension built for freelancers and power users.
+      Your browsing activity and time tracking records stay local on your device.
+    </p>
+
+    <h2>1. Data Stored Locally</h2>
+    <p>
+      CleanTrack stores all tracking and configuration data locally in your browser using
+      <code>chrome.storage.local</code>, including:
+    </p>
+    <ul>
+      <li>Visited website domains, page URLs, and page titles for active/focused time tracking</li>
+      <li>Active time, focused time, and daily usage summaries</li>
+      <li>User-created projects, domain/path rules, and hourly rates</li>
+      <li>Extension preferences (such as theme, idle threshold, and export format settings)</li>
+      <li>Pro license activation status and license key (if activated)</li>
+    </ul>
+    <p>
+      CleanTrack does not operate its own backend servers and does not transmit your browsing history or
+      time logs to external analytics, advertising, or tracking services.
+    </p>
+
+    <h2>2. License Verification (Gumroad)</h2>
+    <p>
+      CleanTrack works locally without an account. If you choose to activate a CleanTrack Pro license key,
+      the extension sends a verification request directly to the Gumroad license API
+      (<code>https://api.gumroad.com/v2/licenses/verify</code>) containing your product identifier and
+      entered license key. Once activated, your Pro status is stored locally in
+      <code>chrome.storage.local</code>.
+    </p>
+
+    <h2>3. Data Export, Backup, and Deletion</h2>
+    <p>
+      You remain in control of your data at all times. You can export a full JSON backup, import a
+      backup, export timesheets (Excel, CSV, or printable PDF), or permanently delete your tracking
+      history inside the CleanTrack dashboard. Uninstalling the extension removes its local extension
+      storage from Chrome.
+    </p>
+
+    <h2>4. No Sale or Sharing of Personal Data</h2>
+    <p>
+      We do not sell, rent, or trade user data to third parties, and we do not use browsing data for
+      advertising or creditworthiness purposes.
+    </p>
+
+    <h2>5. Contact</h2>
+    <p>
+      If you have questions about this privacy policy or CleanTrack, contact:
+      <a href="mailto:bronick089@gmail.com">bronick089@gmail.com</a>
+    </p>
+
+    <div class="footer">
+      CleanTrack — Local-first time tracker.
+    </div>
+  </main>
+</body>
+</html>
